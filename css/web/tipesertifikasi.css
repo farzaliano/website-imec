@@ -1,0 +1,381 @@
+.content-lv2 .content .intrument .flex-instrument{
+	max-width: 100%;
+	margin: 10px auto;
+	display: flex;
+	flex-direction: row;
+	flex-wrap: wrap;
+}
+
+.content-lv2 .content .intrument .flex-instrument .box {
+	position: relative;
+	width: 200px;
+	height: 10%;
+	margin: 25px;
+	box-sizing: border-box;
+	display: inline-block;
+}
+
+.content-lv2 .content .intrument .flex-instrument .box .imageBox {
+	position: relative;
+	overflow: hidden;
+	box-sizing: border-box;
+}
+
+.content-lv2 .content .intrument .flex-instrument .box .imageBox:after {
+	position: relative;
+	overflow: hidden;
+	box-sizing: border-box;
+    border: 5px solid transparent;
+}
+
+.content-lv2 .content .intrument .flex-instrument .box .imageBox img {
+	width: 100%;
+	height: auto;
+	transition: all 0.3s;
+	-webkit-transition: all 0.3s;
+  	-moz-transition: all 0.3s;
+  	-o-transition: all 0.3s;
+}
+
+.content-lv2 .content .intrument .flex-instrument .box:hover .imageBox img {
+	-webkit-transform: scale(1.2);
+  	-moz-transform: scale(1.2);
+  	-o-transform: scale(1.2);
+    -ms-transform: scale(1.2);
+	transform: scale(1.2);
+}
+
+.content-lv2 .content .intrument .flex-instrument .box .overlay-image-box {
+	position: absolute;
+	opacity:0;
+	background:rgba(0, 0, 0, 0.8);
+	top: 0;
+	left: 0;
+	right: 0;
+	bottom: 0;
+	z-index: 1025;
+	cursor: pointer;
+	transition: all 0.3s;
+	-webkit-transition: all 0.3s;
+  	-moz-transition: all 0.3s;
+  	-o-transition: all 0.3s;
+}
+
+.content-lv2 .content .intrument .flex-instrument .box:hover .overlay-image-box {
+	opacity:0;
+}
+
+.content-lv2 .content .intrument .flex-instrument:hover .box .overlay-image-box {
+	opacity:0;
+}
+
+.content-lv2 .content .intrument .flex-instrument:hover .box:not(:hover) .overlay-image-box {
+	opacity:1;
+	background:rgba(0, 0, 0, 0.8);
+}
+
+.content-lv2 .content .intrument .flex-instrument .box .overlay-text-box {
+	position: absolute;
+	opacity:1;
+	background:rgba(255, 255, 255, 0.8);
+	/*top: 0;*/
+	left: 0;
+	right: 0;
+	bottom: 0;
+	z-index: 1025;
+	cursor: pointer;
+	transition: all 0.3s;
+	-webkit-transition: all 0.3s;
+  	-moz-transition: all 0.3s;
+  	-o-transition: all 0.3s;
+}
+
+
+.content-lv2 .content .intrument .flex-instrument .box:hover .overlay-text-box {
+	opacity:1;
+}
+
+.content-lv2 .content .intrument .flex-instrument:hover .box .overlay-text-box {
+	opacity:0;
+}
+
+.content-lv2 .content .intrument .flex-instrument:hover .box:not(:hover) .overlay-text-box {
+	opacity:1;
+}
+.content-lv2 .content .genre .genre-button {
+	font-weight: bold;
+}
+
+div#instrument_text {
+	display: none;
+}
+
+.genreBox {
+	position: relative;
+	width: 180px;
+	height: auto;
+	margin: 25px;
+	box-sizing: border-box;
+	display: inline-block;
+	cursor: pointer;
+}
+
+.genreBox .imageBox {
+	position: relative;
+	overflow: hidden;
+	box-sizing: border-box;
+	padding-bottom: 10px;
+}
+
+.genreBox .imageBox img {
+	width: 100%;
+	margin: 0;
+	padding: 0;
+	height: auto;
+	-webkit-transform: scale(1.05);
+  	-moz-transform: scale(1.05);
+  	-o-transform: scale(1.05);
+    -ms-transform: scale(1.05);
+	transform: scale(1.05);
+	transition: all 2s;
+	-webkit-transition: all 2s;
+  	-moz-transition: all 2s;
+  	-o-transition: all 2s;
+
+}
+
+.genreBox:hover .imageBox img {
+	-webkit-transform: scale(1.2);
+  	-moz-transform: scale(1.2);
+  	-o-transform: scale(1.2);
+    -ms-transform: scale(1.2);	
+	transform: scale(1.2);
+}
+
+.genreBox.active_genre .imageBox img {
+	-webkit-transform: scale(1.2);
+  	-moz-transform: scale(1.2);
+  	-o-transform: scale(1.2);
+    -ms-transform: scale(1.2);	
+	transform: scale(1.2);
+}
+
+.genreBox .overlay-genre-box {
+	font-weight: bold;
+	text-transform: uppercase;
+}
+
+.genreBox .overlay-genre-box .border {
+	border-bottom: 2px solid white;
+	-webkit-transform: scaleX(0);
+  	-moz-transform: scaleX(0);
+  	-o-transform: scaleX(0);
+    -ms-transform: scaleX(0);	
+	transform: scaleX(0);
+	transition: all 0.5s;
+	-webkit-transition: all 0.5s;
+  	-moz-transition: all 0.5s;
+  	-o-transition: all 0.5s;
+}
+
+.genreBox:hover .overlay-genre-box .border {
+	-webkit-transform: scaleX(1);
+  	-moz-transform: scaleX(1);
+  	-o-transform: scaleX(1);
+    -ms-transform: scaleX(1);
+	transform: scaleX(1);
+}
+
+.genreBox.active_genre .overlay-genre-box .border {
+	-webkit-transform: scaleX(1);
+  	-moz-transform: scaleX(1);
+  	-o-transform: scaleX(1);
+    -ms-transform: scaleX(1);
+	transform: scaleX(1);
+	transition: all 0.5s;
+	-webkit-transition: all 0.5s;
+  	-moz-transition: all 0.5s;
+  	-o-transition: all 0.5s;
+}
+
+a:hover {
+	text-decoration: none;
+}
+
+/*---------------------------- Grades Image -----------------------------------------------*/
+.content-lv2 .content .grades .flex-grades{
+	max-width: 100%;
+	margin: 10px auto;
+	display: flex;
+	flex-direction: row;
+	flex-wrap: wrap;
+}
+
+.content-lv2 .content .grades .flex-grades .box {
+	position: relative;
+	width: 100%;
+	height: auto;
+	margin: 0;
+	box-sizing: border-box;
+	display: inline-block;
+}
+
+.content-lv2 .content .grades .flex-grades .box .imageBox {
+	position: relative;
+	overflow: hidden;
+}
+
+.content-lv2 .content .grades .flex-grades .box .imageBox img {
+	width: 100%;
+	height: auto;
+	transition: all 2s;
+	 -webkit-transition: all 0.5s;
+  	-moz-transition: all 0.5s;
+  	-o-transition: all 0.5s;
+}
+
+#cmbGrade {
+	margin: 25px 0 25px 0;
+}
+
+#grade-display-desktop {
+	display: block;
+}
+
+#grade-display-phone {
+	display: none;
+}
+
+.button-submit {
+	background-color: transparent;
+	border: none;
+	cursor: pointer;
+}
+
+.button-submit:focus {
+	outline: none;
+}
+
+/*--------------------------------- Media Queries --------------------------------------*/
+@media (max-width: 1280px) {
+	.content-lv2 .content .intrument .flex-instrument{
+		margin: 0 auto;
+	}
+	
+	.content-lv2 .content .intrument .flex-instrument .box {
+		width: 150px;
+		margin: 15px 15px 15px 10px;
+	}
+
+	.genreBox {
+		width: 150px;
+		margin: 15px 15px 15px 10px;
+	}
+}
+
+@media (max-width: 768px) {
+	.content-lv2 .content .intrument .flex-instrument{
+		margin: 0 auto;
+	}
+	
+	.content-lv2 .content .intrument .flex-instrument .box {
+		width: 125px;
+		margin: 15px 15px 15px 10px;
+	}
+
+    .genreBox {
+		width: 125px;
+		margin: 15px 15px 15px 10px;
+	}
+}
+
+@media (max-width: 725px) {
+
+	.content-lv2 .content .intrument .flex-instrument .box .imageBox {
+		box-sizing: border-box;
+	}
+
+	.content-lv2 .content .intrument .flex-instrument{
+		margin: 0 auto;
+	}
+
+	.content-lv2 .content .intrument .flex-instrument .box {
+		width: 125px;
+		margin: 15px 15px 15px 10px;
+	}
+
+	.genreBox {
+		width: 125px;
+		margin: 15px 15px 15px 10px;
+	}
+
+    #grade-display-phone {
+		display: block;
+	}
+
+	#grade-display-desktop {
+		display: none;
+	}
+
+}
+
+@media (max-width: 400px) {
+
+	.content-lv2 .content .intrument .flex-instrument .box .imageBox {
+		box-sizing: border-box;
+	}
+
+	.content-lv2 .content .intrument .flex-instrument{
+		margin: 0 auto;
+	}
+
+	.content-lv2 .content .intrument .flex-instrument .box {
+		width: 115px;
+		margin: 15px 15px 15px 10px;
+	}
+
+	.genreBox {
+		width: 115px;
+		margin: 15px 15px 15px 10px;
+	}
+
+	#grade-display-phone {
+		display: block;
+	}
+
+	#grade-display-desktop {
+		display: none;
+	}
+}
+
+
+@media (max-width: 350px) {
+
+	.content-lv2 .content .intrument .flex-instrument .box .imageBox {
+		box-sizing: border-box;
+	}
+
+	.content-lv2 .content .intrument .flex-instrument{
+		margin: 0 auto;
+	}
+
+	.content-lv2 .content .intrument .flex-instrument .box {
+		width: 100px;
+		margin: 15px 5px 15px 5px;
+	}
+
+	.genreBox {
+		width: 100px;
+		margin: 15px 15px 15px 10px;
+	}
+
+	#grade-display-phone {
+		display: block;
+	}
+
+	#grade-display-desktop {
+		display: none;
+	}
+}
+
+

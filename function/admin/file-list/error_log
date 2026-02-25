@@ -1,0 +1,4 @@
+[27-Jun-2019 01:57:44 Asia/Jakarta] PHP Notice:  Undefined index: fileList_name in /home/u5699648/public_html/function/admin/file-list/addFileListRecord.php on line 14
+[27-Jun-2019 01:57:44 Asia/Jakarta] PHP Notice:  Undefined index: fileList_info in /home/u5699648/public_html/function/admin/file-list/addFileListRecord.php on line 16
+[27-Jun-2019 01:57:44 Asia/Jakarta] PHP Notice:  Undefined index: fileList_category in /home/u5699648/public_html/function/admin/file-list/addFileListRecord.php on line 18
+[27-Jun-2019 01:57:44 Asia/Jakarta] PHP Notice:  Undefined index: fileList_file in /home/u5699648/public_html/function/admin/file-list/addFileListRecord.php on line 28

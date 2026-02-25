@@ -1,0 +1,152 @@
+<div class="modals">
+	<div class="modal fade" id="sort_modal_formInstrument" tabindex="-1" role="dialog" aria-labelledby="myModalLabel">
+		<!-- MODAL DIALOG -->
+		<div class="modal-dialog" role="document">
+			<!-- MODAL CONTENT -->
+			<div class="modal-content">
+				<!-- MODAL HEADER -->
+				<div class="modal-header">
+					<h4 class="modal-title" id="myModalLabel">Form Instrument Data Order</h4>
+					<button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true" style="color:red; font-weight: bold;">x</span></button>
+				</div>
+				<!-- MODAL BODY -->
+				<div class="modal-body">
+					<!-- RECORD TABLE -->
+					<small class="text-muted">
+						(Click & Drag table row to arrange the order)
+					</small>
+					<div id="table_formInstrument_order"></div>
+				</div>
+				<div class="modal-footer">
+					<button type="button" class="btn btn-default" data-dismiss="modal">Done</button>
+				</div>
+			</div>
+		</div>
+	</div>
+</div>
+
+<!-- MODAL VIEW -->
+<div class="modals">
+	<div class="modal fade" id="view_modal_formInstrument" tabindex="-1" role="dialog" aria-labelledby="myModalLabel">
+		<!-- MODAL DIALOG -->
+		<div class="modal-dialog" role="document">
+			<!-- MODAL CONTENT -->
+			<div class="modal-content">
+				<!-- MODAL HEADER -->
+				<div class="modal-header">
+					<h4 class="modal-title" id="myModalLabel">Data Instrument</h4>
+					<button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true" style="color:red; font-weight: bold;">x</span></button>
+				</div>
+				<!-- MODAL BODY -->
+				<form action="" method="" id="modalFormViewFormInstrument">
+					<div class="modal-body">
+						<!-- SETUP -->
+						<!-- <h3 class="modal-title">View data</h3> -->
+						<br>
+						<div class="form-group">
+							<label>Kode Instrument :</label>
+							<label name="view_formInstrument_code" id="view_formInstrument_code" class="form-control"></label>
+						</div>
+						<div class="form-group">
+							<label>Nama Instrument :</label>
+							<label name="view_formInstrument_name" id="view_formInstrument_name" class="form-control"></label>
+						</div>
+						<div class="form-group">
+							<label>Status : </label>
+							<label name="view_formInstrument_status" id="view_formInstrument_status" class="form-control"></label>
+						</div>
+					</div>
+				</form>
+				<div class="modal-footer">
+					<button type="button" class="btn btn-default" data-dismiss="modal">Close</button>
+				</div>
+			</div>
+
+		</div>
+	</div>
+</div>
+
+<!-- MODAL - UPDATE -->
+<div class="modal fade" id="update_modal_formInstrument" tabindex="-1" role="dialog" aria-labelledby="myModalLabel">
+	<!-- MODAL DIALOG -->
+	<div class="modal-dialog" role="document">
+		<!-- MODAL CONTENT -->
+		<div class="modal-content">
+			<!-- MODAL HEADER -->
+			<div class="modal-header">
+				<h4 class="modal-title" id="myModalLabel">Update Data Instrument</h4>
+				<button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true" style="color:red; font-weight: bold;">x</span></button>
+			</div>
+			<!-- MODAL BODY -->
+			<form action="" method="POST" id="modalFormUpdateFormInstrument">
+				<div class="modal-body">
+					<div class="form-group">
+						<label for="update_formInstrument_code">Kode Instrument :</label>
+						<input type="text" name="update_formInstrument_code" id="update_formInstrument_code" placeholder="Masukkan kode Instrument" maxlength="25" required class="form-control" >
+					</div>
+					<div class="form-group">
+						<label for="update_formInstrument_name">Nama Instrument :</label>
+						<input type="text" name="update_formInstrument_name" id="update_formInstrument_name" placeholder="Masukkan nama Instrument" maxlength="150" required class="form-control" >
+					</div>
+					<div class="form-group">
+						<label for="update_formInstrument_status">status :</label>
+						<select class="form-control" name="update_formInstrument_status" id="update_formInstrument_status">
+							<option value = "0">Tidak Aktif</option>
+							<option value = "1">Aktif</option>
+						</select>
+					</div>
+					<div class="form-group">
+						<input type="hidden" name="current_formInstrument_code" id="current_formInstrument_code" class="form-control">
+					</div>
+				</div>
+			</form>	
+			<div class="modal-footer">
+				<button type="button" class="btn btn-default" data-dismiss="modal">Cancel</button>
+				<button type="button" class="btn btn-primary" onclick="UpdateFormInstrumentDetails()">Save Changes</button>
+			</div>
+
+		</div>
+	</div>
+</div>
+
+
+<!-- MODAL ADD -->
+<div class="modal fade" id="add_modal_formInstrument" tabindex="-1" role="dialog" aria-labelledby="myModalLabel">
+	<!-- MODAL DIALOG -->
+	<div class="modal-dialog" role="document">
+		<!-- MODAL CONTENT -->
+		<div class="modal-content">
+			<!-- MODAL HEADER -->
+			<div class="modal-header">
+				<h4 class="modal-title" id="myModalLabel">Tambah Data Instrument</h4>
+				<button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true" style="color:red; font-weight: bold;">x</span></button>
+			</div>
+			<!-- MODAL BODY -->
+			<form enctype="multipart/form-data" action="" method="POST" id="modalFormAddFormInstrument">
+				<div class="modal-body">
+					<div class="form-group">
+						<label for="formInstrument_name">Kode Instrument :</label>
+						<input type="text" name="formInstrument_code" id="formInstrument_code" placeholder="Masukkan kode Instrument" maxlength="150" required class="form-control" >
+					</div>
+					<div class="form-group">
+						<label for="formInstrument_name">Nama Instrument :</label>
+						<input type="text" name="formInstrument_name" id="formInstrument_name" placeholder="Masukkan nama Instrument" maxlength="150" required class="form-control" >
+					</div>
+					
+					<div class="form-group">
+						<label for="formInstrument_status">Status :</label>
+						<select class="form-control" name="formInstrument_status" id="formInstrument_status">
+							<option value = "0">Tidak Aktif</option>
+							<option value = "1">Aktif</option>
+						</select>
+					</div>
+				</div>
+			</form>
+			<div class="modal-footer">
+				<button type="button" class="btn btn-default" data-dismiss="modal">Cancel</button>
+				<button type="button" class="btn btn-primary" onclick="AddRecordFormInstrument()">Submit</button>
+			</div>
+
+		</div>
+	</div>
+</div>

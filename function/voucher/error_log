@@ -1,0 +1,9 @@
+[07-Jul-2019 04:17:49 Asia/Jakarta] PHP Notice:  Undefined index: dataCount in /home/u5699648/public_html/function/voucher/readVoucherRecords.php on line 102
+[07-Jul-2019 04:17:49 Asia/Jakarta] PHP Warning:  Division by zero in /home/u5699648/public_html/function/voucher/readVoucherRecords.php on line 104
+[07-Jul-2019 04:17:50 Asia/Jakarta] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 65028096 bytes) in /home/u5699648/public_html/function/voucher/readVoucherRecords.php on line 291
+[07-Jul-2019 04:18:12 Asia/Jakarta] PHP Notice:  Undefined index: dataCount in /home/u5699648/public_html/function/voucher/readVoucherRecords.php on line 102
+[07-Jul-2019 04:18:12 Asia/Jakarta] PHP Warning:  Division by zero in /home/u5699648/public_html/function/voucher/readVoucherRecords.php on line 104
+[07-Jul-2019 04:18:13 Asia/Jakarta] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 65028096 bytes) in /home/u5699648/public_html/function/voucher/readVoucherRecords.php on line 291
+[07-Jul-2019 04:20:01 Asia/Jakarta] PHP Notice:  Undefined index: dataCount in /home/u5699648/public_html/function/voucher/readVoucherRecords.php on line 102
+[07-Jul-2019 04:20:01 Asia/Jakarta] PHP Warning:  Division by zero in /home/u5699648/public_html/function/voucher/readVoucherRecords.php on line 104
+[07-Jul-2019 04:20:02 Asia/Jakarta] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 65028096 bytes) in /home/u5699648/public_html/function/voucher/readVoucherRecords.php on line 291

@@ -1,0 +1,5 @@
+[20-Jun-2019 17:52:33 Asia/Jakarta] PHP Warning:  mysqli_connect(): (HY000/2002): Connection refused in /home/u5699648/public_html/function/dbc.php on line 8
+[20-Jun-2019 17:52:38 Asia/Jakarta] PHP Warning:  mysqli_connect(): (HY000/2002): Connection refused in /home/u5699648/public_html/function/dbc.php on line 8
+[20-Jun-2019 17:52:43 Asia/Jakarta] PHP Warning:  mysqli_connect(): (HY000/2002): Connection refused in /home/u5699648/public_html/function/dbc.php on line 8
+[20-Jun-2019 17:56:33 Asia/Jakarta] PHP Warning:  mysqli_connect(): (HY000/2002): Connection refused in /home/u5699648/public_html/function/dbc.php on line 8
+[20-Jun-2019 17:56:38 Asia/Jakarta] PHP Warning:  mysqli_connect(): (HY000/2002): Connection refused in /home/u5699648/public_html/function/dbc.php on line 8

@@ -1,0 +1,490 @@
+<!-- <!DOCTYPE html>
+<html>
+	 <head>
+		  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+		  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+		  <title>Notifikasi Receipt</title>
+	</head>
+	<style>
+		a
+		{
+			text-decoration: none;
+			color: white;
+		}
+	</style>
+	<body style="margin: 0; padding: 0;">
+		 <table border="1" cellpadding="0" cellspacing="0" width="100%">
+			  <tr>
+				   <td>
+					<table align="center" border="0" cellpadding="0" cellspacing="0" width="600" style="border: 1px solid #cccccc;">
+					 <tr>
+						  <td align="center" bgcolor="#ffffff" style="padding-top: 50px; padding-right:0px; padding-bottom: 50px; padding-left: 0px;">
+							   	 <img src="%imec_img%" alt="%imec_alt%" width="200" style="display: inline-block;" />
+							   	 <img src="%trinity_img%" alt="%trinity_alt%" width="200" style="display: inline-block;" />
+						  </td>
+					 </tr>
+		 			 <tr>
+						<td align="center">
+
+						</td>
+					 </tr>
+					 <tr>
+						<td bgcolor="#FF1D71" style="padding: 20px 30px 40px 30px; border-bottom: 2px solid #cccccc; border-top: 2px solid #cccccc;">
+							 <table border="0" cellpadding="0" cellspacing="0" width="100%">
+
+								  <tr>
+									   <td align="center">
+									    <h2 style="color: white;">Notifikasi Receipt</h2>
+									   </td>
+								  </tr>
+								  <tr>
+									  <td style="padding: 20px 10px 20px 10px; color: white; text-align: center;">
+											<br>
+											<p>Berikut adalah informasi penerima receipt :</p>
+											<h4>Nama : %nama%</h4>
+											<h4>Email : %email%</h4>
+											<h4>Tipe : %form_type%</h4>
+											<h4>Genre : %genre_id%</h4>
+											<p>*Untuk dapat melihat receipt, silahkan masuk ke link  atau tekan tombol yang telah disediakan di bawah. Kami anjurkan untuk membuka link dengan menggunakan browser google chrome atau mozilla firefox agar tidak terjadi kendala saat melakukan proses print.</p>
+											<br>
+									  </td>
+								  </tr>
+								  <tr>
+								  	<td align="center">
+								  		<table>
+								  			<tr>
+								  				<td align="center" style="padding: 5px 15px 5px 15px; border-radius: 7px;  border: 1px solid #cccccc;" bgcolor="#FFFFFF">
+											  		<a class="button" href="%url_button%" target="_blank" style="padding: 8px 12px; color: #FF1D71;text-decoration: none;font-weight:bold;display: inline-block;">Lihat Receipt</a>
+											  	</td>
+								  			</tr>
+								  		</table>
+								  	</td>
+								  </tr>
+								  <tr>
+									  <td style="padding: 20px 10px 30px 10px; color: white; text-align: center;">
+									   <p>Jika tombol di atas tidak berfungsi, silahkan copy dan paste url di bawah ini.</p>
+									   <br>
+									   <p>%url_button%</p>
+									  </td>
+								  </tr>
+							 </table>
+						</td>
+					 </tr>
+					 <tr>
+					 	<td align="right" style="padding: 20px 50px 30px 10px;">
+							<p style="font-weight: bold;">International Music Exam Centre 2019</p>
+					 	</td>
+					 </tr>
+					</table>
+				   </td>
+			  </tr>
+		 </table>
+	</body>
+</html> -->
+
+<!DOCTYPE html>
+<html>
+	 <head>
+		  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+		  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+		  <title>Notifikasi Receipt</title>
+	</head>
+	<body style="margin: 0; padding: 0; background-color: #e5e5e5;">
+	<table border="0" cellpadding="0" cellspacing="0" width="100%">
+		<thead style="background-color: white;">
+			<tr align="center">
+				<td style="padding-top: 25px; padding-bottom: 35px;"> 
+				 	<img src="%imec_img%" alt="%imec_alt%" width="200" style="display: inline-block;" />
+					<img src="%trinity_img%" alt="%trinity_alt%" width="200" style="display: inline-block;" />
+				</td>
+			</tr>
+			<tr align="center">
+				<td>
+					<h1 style="font-weight: bold; text-align: center;">I-MEC</h1>
+					<h3 style="text-align: center; margin-bottom: 25px;">%title_receipt%</h3>
+					<h3 style="font-weight: bold; text-transform: uppercase; text-align: center; margin-bottom: 50px;">Thank You For your registration</h3>
+				</td>
+			</tr>
+		</thead>
+		<tbody class="mt-5">
+			<tr>
+				<td style="padding: 0 15%; padding-top: 15px;">
+					<h2 style="font-weight: bold;">Receipt</h2>
+					<h2 style="font-weight: bold; padding-top:20px;">Transaction Details</h2>
+					<h3 style="display: block; padding-bottom: 15px;">Number: %number_receipt%</h3>	
+					<h3 style="display: block;">Date: %date_receipt%</h3>
+				</td>
+			</tr>
+			<tr>
+				<td style="padding: 35px 15%">
+					<table border="0" cellpadding="0" cellspacing="0" width="100%" bgcolor="black" style="border: 5px solid white;" >
+						<thead>
+						    <tr>
+						      <th style="text-align: left; font-weight: bold; text-transform: uppercase; color: white;">
+						      	<h3 style="padding-left: 15px;">Description</h3>
+						      </th>
+						      <th style="font-weight: bold; text-transform: uppercase; color: white; text-align: right">
+						      	<h3 style="padding-right: 15px;">Price</h3>
+						      </th>
+						    </tr>
+						  </thead>
+						  <tbody>
+						    <tr style="background-color: #e5e5e5; color: black;">
+						      <th style="text-align: left;"><h3 style="padding-left: 15px;">Total</h3></th>
+						      <td style="font-weight: bold; text-align: right;"><h3 style="padding-right: 15px;">%total_receipt%</h3></td>
+						    </tr>
+						</tbody>
+					</table>
+				</td>
+			</tr>
+			<tr>
+				<td style="padding: 0 15%; padding-bottom:25px;">
+					<h2 style="font-weight: bold;">Entry Details</h2>
+				</td>
+			</tr>
+			<tr>
+				<td style="padding: 0 15%">
+					<table class="unite" style="background-color: white; width: 100%;">
+					   	<tr>
+					      <th style="padding: 0 15px; text-align: left; text-transform: uppercase; font-weight: bold;">Name Of Applicant</th>
+					      <td style="text-align: left; padding: 25px;">%applicant_name_receipt%</td>
+					    </tr>
+					    <tr>
+					      <th style="padding: 0 15px; text-align: left; text-transform: uppercase; font-weight: bold;">Address</th>
+					      <td style="text-align: left; padding: 25px;">%applicant_address_receipt%</td>
+					    </tr>
+					    <tr>
+					      <th style="padding: 0 15px; text-align: left; text-transform: uppercase; font-weight: bold;">Mobile phonne / whatsapp</th>
+					      <td style="text-align: left; padding: 25px;">%applicant_phone_receipt%</td>
+					    </tr>
+					    <tr>
+					      <th style="padding: 0 15px; text-align: left; text-transform: uppercase; font-weight: bold;">Email</th>
+					      <td style="text-align: left; padding: 25px;">%applicant_email_receipt%</td>
+					    </tr>
+					    <tr>
+					      <th style="padding: 0 15px; text-align: left; text-transform: uppercase; font-weight: bold;">School Name</th>
+					      <td style="text-align: left; padding: 25px;">%school_name_receipt%</td>
+					    </tr>
+					    <tr>
+					      <th style="padding: 0 15px; text-align: left; text-transform: uppercase; font-weight: bold;">School On Certificate</th>
+					      <td style="text-align: left; padding: 25px;">%certificate_receipt%</td>
+					    </tr>
+					    	%group_type%
+							%group_name%
+							%group_subject%
+							%group_level%
+							%group_grade%
+							%group_conductor%
+							%group_accompanist%
+							%group_price%
+					    <tr>
+					      <th style="padding: 0 15px; text-align: left; text-transform: uppercase; font-weight: bold;">File Candidate (more than 5 person)</th>
+					      <td style="text-align: left; padding: 25px;">%file_receipt%</td>
+					     <tr>
+					     	%candidates_details%
+					    </tr>
+					    <tr>
+					     	%candidate_name_receipt%
+					      	%candidate_name_value_receipt%
+					    </tr>
+					    <tr>
+					      	%date_birth_receipt%
+					      	%date_birht_value_receipt%
+					    </tr>
+					    <tr>
+					      	%gender_receipt%
+					      	%gender_value_receipt%
+					    </tr>
+					    <tr>
+							%email_receipt%
+							%email_value_receipt%
+					    </tr>
+					    <tr>
+							%subject_receipt%
+							%subject_value_receipt%
+					    </tr>
+					    <tr>
+							%diploma_receipt%
+							%diploma_value_receipt%
+					    </tr>
+					    <tr>
+							%grade_receipt%
+							%grade_value_receipt%
+					    </tr>
+					    <tr>
+							%fee_receipt%
+							%fee_value_receipt%
+					    </tr>
+					    <tr>
+							%admin_fee_receipt%
+							%admin_fee_value_receipt%
+					    </tr>
+					    <tr>
+							%total_fee_receipt%
+							%total_fee_value_receipt%
+					    </tr>
+
+
+						  	%i_receipt1%
+					    <tr>
+					     	%candidate_name_receipt1%
+					      	%candidate_name_value_receipt1%
+					    </tr>
+					    <tr>
+					      	%date_birth_receipt1%
+					      	%date_birht_value_receipt1%
+					    </tr>
+					    <tr>
+					      	%gender_receipt1%
+					      	%gender_value_receipt1%
+					    </tr>
+					    <tr>
+							%email_receipt1%
+							%email_value_receipt1%
+					    </tr>
+					    <tr>
+							%subject_receipt1%
+							%subject_value_receipt1%
+					    </tr>
+					    <tr>
+							%grade_receipt1%
+							%grade_value_receipt1%
+					    </tr>
+					    <tr>
+							%level_receipt1%
+							%level_value_receipt1%
+					    </tr>
+					    <tr>
+							%fee_receipt1%
+							%fee_value_receipt1%
+					    </tr>
+					    <tr>
+							%member_fee_receipt1%
+							%member_fee_value_receipt1%
+					    </tr>
+					    <tr>
+							%admin_fee_receipt1%
+							%admin_fee_value_receipt1%
+					    </tr>
+					    <tr>
+							%total_fee_receipt1%
+							%total_fee_value_receipt1%
+					    </tr>
+					    <tr>
+					    	<td style="padding: 15px;"></td>
+					    </tr>
+
+
+						  	%i_receipt2%
+					    <tr>
+					     	%candidate_name_receipt2%
+					      	%candidate_name_value_receipt2%
+					    </tr>
+					    <tr>
+					      	%date_birth_receipt2%
+					      	%date_birht_value_receipt2%
+					    </tr>
+					    <tr>
+					      	%gender_receipt2%
+					      	%gender_value_receipt2%
+					    </tr>
+					    <tr>
+							%email_receipt2%
+							%email_value_receipt2%
+					    </tr>
+					    <tr>
+							%subject_receipt2%
+							%subject_value_receipt2%
+					    </tr>
+					    <tr>
+							%grade_receipt2%
+							%grade_value_receipt2%
+					    </tr>
+					    <tr>
+							%level_receipt2%
+							%level_value_receipt2%
+					    </tr>
+					    <tr>
+							%fee_receipt2%
+							%fee_value_receipt2%
+					    </tr>
+					    <tr>
+							%member_fee_receipt2%
+							%member_fee_value_receipt2%
+					    </tr>
+					    <tr>
+							%admin_fee_receipt2%
+							%admin_fee_value_receipt2%
+					    </tr>
+					    <tr>
+							%total_fee_receipt2%
+							%total_fee_value_receipt2%
+					    </tr>
+					    <tr>
+					    	<td style="padding: 15px;"></td>
+					    </tr>
+
+						  	%i_receipt3%
+					    <tr>
+					     	%candidate_name_receipt3%
+					      	%candidate_name_value_receipt3%
+					    </tr>
+					    <tr>
+					      	%date_birth_receipt3%
+					      	%date_birht_value_receipt3%
+					    </tr>
+					    <tr>
+					      	%gender_receipt3%
+					      	%gender_value_receipt3%
+					    </tr>
+					    <tr>
+							%email_receipt3%
+							%email_value_receipt3%
+					    </tr>
+					    <tr>
+							%subject_receipt3%
+							%subject_value_receipt3%
+					    </tr>
+					    <tr>
+							%grade_receipt3%
+							%grade_value_receipt3%
+					    </tr>
+					    <tr>
+							%level_receipt3%
+							%level_value_receipt3%
+					    </tr>
+					    <tr>
+							%fee_receipt3%
+							%fee_value_receipt3%
+					    </tr>
+					    <tr>
+							%member_fee_receipt3%
+							%member_fee_value_receipt3%
+					    </tr>
+					    <tr>
+							%admin_fee_receipt3%
+							%admin_fee_value_receipt3%
+					    </tr>
+					    <tr>
+							%total_fee_receipt3%
+							%total_fee_value_receipt3%
+					    </tr>
+					    <tr>
+					    	<td style="padding: 15px;"></td>
+					    </tr>
+
+
+						  	%i_receipt4%
+					    <tr>
+					     	%candidate_name_receipt4%
+					      	%candidate_name_value_receipt4%
+					    </tr>
+					    <tr>
+					      	%date_birth_receipt4%
+					      	%date_birht_value_receipt4%
+					    </tr>
+					    <tr>
+					      	%gender_receipt4%
+					      	%gender_value_receipt4%
+					    </tr>
+					    <tr>
+							%email_receipt4%
+							%email_value_receipt4%
+					    </tr>
+					    <tr>
+							%subject_receipt4%
+							%subject_value_receipt4%
+					    </tr>
+					    <tr>
+							%grade_receipt4%
+							%grade_value_receipt4%
+					    </tr>
+					    <tr>
+							%level_receipt4%
+							%level_value_receipt4%
+					    </tr>
+					    <tr>
+							%fee_receipt4%
+							%fee_value_receipt4%
+					    </tr>
+					    <tr>
+							%member_fee_receipt4%
+							%member_fee_value_receipt4%
+					    </tr>
+					    <tr>
+							%admin_fee_receipt4%
+							%admin_fee_value_receipt4%
+					    </tr>
+					    <tr>
+							%total_fee_receipt4%
+							%total_fee_value_receipt4%
+					    </tr>
+					    <tr>
+					    	<td style="padding: 15px;"></td>
+					    </tr>
+
+
+						  	%i_receipt5%
+					    <tr>
+					     	%candidate_name_receipt5%
+					      	%candidate_name_value_receipt5%
+					    </tr>
+					    <tr>
+					      	%date_birth_receipt5%
+					      	%date_birht_value_receipt5%
+					    </tr>
+					    <tr>
+					      	%gender_receipt5%
+					      	%gender_value_receipt5%
+					    </tr>
+					    <tr>
+							%email_receipt5%
+							%email_value_receipt5%
+					    </tr>
+					    <tr>
+							%subject_receipt5%
+							%subject_value_receipt5%
+					    </tr>
+					    <tr>
+							%grade_receipt5%
+							%grade_value_receipt5%
+					    </tr>
+					    <tr>
+							%level_receipt5%
+							%level_value_receipt5%
+					    </tr>
+					    <tr>
+							%fee_receipt5%
+							%fee_value_receipt5%
+					    </tr>
+					    <tr>
+							%member_fee_receipt5%
+							%member_fee_value_receipt5%
+					    </tr>
+					    <tr>
+							%admin_fee_receipt5%
+							%admin_fee_value_receipt5%
+					    </tr>
+					    <tr>
+							%total_fee_receipt5%
+							%total_fee_value_receipt5%
+					    </tr>
+					    <tr>
+					    	<td style="padding: 15px;"></td>
+					    </tr>
+
+					</table>
+				</td>
+			</tr>
+		</tbody>
+		<tfoot>
+			<tr>
+				<td style="padding: 30px;"> 
+					<img src="%imec_img%" alt="%imec_alt%" width="100" style="display: inline-block;" />
+					<img src="%trinity_img%" alt="%trinity_alt%" width="100" style="display: inline-block;" />
+				</td>
+			</tr>
+		</tfoot>
+	</table>
+	</body>
+</html>

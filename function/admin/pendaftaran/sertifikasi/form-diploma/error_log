@@ -1,0 +1,4 @@
+[07-Jul-2019 04:24:01 Asia/Jakarta] PHP Notice:  Undefined index: dataCount in /home/u5699648/public_html/function/admin/pendaftaran/sertifikasi/form-diploma/readFormDiplomaRecords.php on line 103
+[07-Jul-2019 04:24:01 Asia/Jakarta] PHP Warning:  Division by zero in /home/u5699648/public_html/function/admin/pendaftaran/sertifikasi/form-diploma/readFormDiplomaRecords.php on line 105
+[11-Jul-2019 01:39:58 Asia/Jakarta] PHP Notice:  Undefined index: dataCount in /home/u5699648/public_html/function/admin/pendaftaran/sertifikasi/form-diploma/readFormDiplomaRecords.php on line 103
+[11-Jul-2019 01:39:58 Asia/Jakarta] PHP Warning:  Division by zero in /home/u5699648/public_html/function/admin/pendaftaran/sertifikasi/form-diploma/readFormDiplomaRecords.php on line 105

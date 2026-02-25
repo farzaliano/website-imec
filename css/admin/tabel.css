@@ -1,0 +1,15 @@
+@media screen and (max-width: 300px) {
+    th {
+        font-size: 100%;
+    }
+}
+
+@media screen and (max-width: 720px) {
+    th {
+        font-size: 150%;
+    }
+}
+
+/*table:hover {
+    cursor: pointer;
+}  */

@@ -1,0 +1,100 @@
+.button-diploma {
+	border: none;
+	color: white;
+	background-color: #808080;
+	padding: 8px 50px;
+	text-align: center;
+	text-decoration: none;
+	display: inline-block;
+	font-size: 16px;
+	margin: 25px 0;
+}
+
+.button-diploma:hover {
+    -webkit-filter: brightness(75%);
+	filter: brightness(75%);
+	cursor: pointer;
+}
+
+.diploma ul	{
+	margin: 50px 0;
+}
+
+.diploma ul	li {
+	list-style: none;
+	margin: 50px 0;
+}
+
+.box {
+	position: relative;
+	max-width: 75%;
+	/*width: 200px;*/
+	height: auto;
+	margin: 25px auto;
+	box-sizing: border-box;
+	display: inline-block;
+}
+
+.box .imageBox {
+	position: relative;
+	overflow: hidden;
+}
+
+.box .imageBox img {
+	width: 100%;
+	height: auto;
+    transition: all 2s;
+    -webkit-transition: all 2s;
+    -moz-transition: all 2s;
+    -o-transition: all 2s;
+}
+
+.cover_syllabus {
+	max-width: 100%;
+}
+
+/*--------------------------------- Media Queries --------------------------------------*/
+@media (max-width: 1024px) {
+
+	.cover_syllabus {
+		max-width: 100%;
+	}
+
+}
+
+@media (max-width: 725px) {
+
+	.cover_syllabus {
+		max-width: 100%;
+	}
+
+	.box {
+		max-width: 100%;
+	}
+
+}
+
+@media (max-width: 599px) {
+
+	.cover_syllabus {
+		max-width: 45%;
+	}
+
+	.box {
+		max-width: 100%;
+	}
+
+}
+
+@media (max-width: 350px) {
+
+	.cover_syllabus {
+		max-width: 50%;
+	}
+
+	.box {
+		max-width: 100%;
+	}
+
+}
+

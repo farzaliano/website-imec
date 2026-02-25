@@ -1,0 +1,690 @@
+/*@import "https://fonts.googleapis.com/css?family=Poppins:300,400,500,600,700";*/
+@import url('https://fonts.googleapis.com/css?family=Lato&display=swap');
+html 
+{
+    /*temp*/
+   /*background-image:url('../../img/revenue/sertifikasi/background-edukasi1.png');
+   background-size: cover;
+   background-repeat: repeat;*/
+
+}
+
+body {
+    color: black;
+    font-family: 'Lato', sans-serif;
+    background: #fafafa;
+
+}
+
+img{
+    max-height:460px;
+    max-width:460px;
+    padding:10px 0px;
+    height:auto;
+    width:auto;
+}
+
+button {
+   white-space: normal !important;
+   word-wrap: break-word;
+}
+
+a,
+a:hover,
+a:focus {
+    color: inherit;
+    text-decoration: none;
+    transition: all 0.3s;
+    -webkit-transition: all 0.3s;
+    -moz-transition: all 0.3s;
+    -o-transition: all 0.3s;
+}
+
+.navbar {
+    padding: 15px 10px;
+    background: #3161da;
+    border: none;
+    border-radius: 0;
+    margin-bottom: 40px;
+    box-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
+}
+
+
+.nav-logo:hover {
+  -webkit-filter: brightness(75%); /* Safari 6.0 - 9.0 */
+  filter: brightness(75%);
+}
+
+#navbar_user_dropdown.dropdown-toggle::after {
+
+   display: none !important;
+
+}
+/*#navbar_user_dropdown .dropdown-toggle::after {
+    display:none !important;
+}
+
+*/
+/* set all textareas / input bg color to white*/
+textarea {
+    background-color:#FFF !important;
+}
+
+/*input {
+    background-color:#FFF !important;
+    }*/
+
+    .custom_checkbox_large
+    {width: 30px; height: 30px;
+    }
+
+
+/* ---------------------------------------------------
+    SCROLLBAR STYLE
+    ----------------------------------------------------- */
+
+    /* width */
+    ::-webkit-scrollbar {
+      width: 10px;
+  }
+
+  /* Track */
+  ::-webkit-scrollbar-track {
+      background: #f1f1f1; 
+  }
+
+  /* Handle */
+  ::-webkit-scrollbar-thumb {
+      background: #888; 
+  }
+
+  /* Handle on hover */
+  ::-webkit-scrollbar-thumb:hover {
+      background: #555; 
+  }
+
+  /*Mozilla*/
+  html
+  {
+    scrollbar-color: #c2c2c2 #f2f2f2;
+    scrollbar-width: thin;
+}
+
+
+/* ---------------------------------------------------
+    SIDEBAR STYLE
+    ----------------------------------------------------- */
+
+    #sidebar {
+        width: 250px;
+        position: fixed;
+        top: 0;
+        left: -250px;
+        height: 100vh;
+        z-index: 999;
+        background: #2a2a2a;
+        color: #fff;
+        transition: all 0.3s;
+        -webkit-transition: all 0.3s;
+        -moz-transition: all 0.3s;
+        -o-transition: all 0.3s;
+        overflow-y: auto;
+        overflow-x:hidden;
+        /* box-shadow: 3px 3px 3px rgba(0, 0, 0, 0.2); */
+        /*Edge IE 10/11*/
+        -ms-overflow-style: -ms-autohiding-scrollbar;
+        /*Mozilla firefox for scrollbar*/
+        /* scrollbar-width: none; */
+    }
+
+
+
+    /* #sidebar::-webkit-scrollbar-track
+    {
+        -webkit-box-shadow: inset 0 0 6px rgba(0,0,0,0.3);
+        border-radius: 10px;
+         background-color: #F5F5F5;
+    }
+
+    #sidebar::-webkit-scrollbar
+    {
+        width: 0px;
+        background-color: #F5F5F5;
+    }
+
+    #sidebar::-webkit-scrollbar-thumb
+    {
+        border-radius: 10px;
+        -webkit-box-shadow: inset 0 0 6px rgba(0,0,0,.3);
+        background-color: #737982;
+        } */
+
+        #sidebar.active {
+            left: 0;
+        }
+
+        #dismiss {
+            width: 35px;
+            height: 35px;
+            line-height: 35px;
+            text-align: center;
+            background: #2a2a2a;
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            cursor: pointer;
+            transition: all 0.3s;
+            -webkit-transition: all 0.3s;
+            -moz-transition: all 0.3s;
+            -o-transition: all 0.3s;
+        }
+
+        #dismiss:hover {
+            background: #fff;
+            color: #3161da;
+        }
+
+        .overlay {
+            display: none;
+            position: fixed;
+            width: 100vw;
+            height: 100vh;
+            background: rgba(0, 0, 0, 0.3);
+            z-index: 998;
+            opacity: 0;
+            transition: all 0.5s ease-in-out;
+            -webkit-transition: all 0.5s ease-in-out;
+            -moz-transition: all 0.5s ease-in-out;
+            -o-transition: all 0.5s ease-in-out;
+        }
+
+        .overlay.active {
+            display: block;
+            opacity: 1;
+        }
+
+        #sidebar .sidebar-header {
+            /*padding: 20px;*/
+            /*background: #2a2a2a;*/
+            background: #fff;
+            color: #000000;
+        }
+
+    /*#sidebar ul.components {
+        padding: 20px 0;
+
+        }*/
+
+        #sidebar ul li a {
+            padding: 10px;
+            font-size: 1.2em;
+            display: block;
+        }
+
+        #sidebar ul li a:hover {
+            color: #3161da;
+            background: #fff;
+        }
+
+
+
+/*    #sidebar ul li.active>a,
+    a[aria-expanded="true"] {
+        color: #fff;
+        background: #2a2a2a;
+        }*/
+
+   /* #sidebar ul li a.active {
+        color: #F2F2F2;
+        padding: 10px;
+        background: #2a2a2a;
+    }    
+    */
+
+    #sidebar ul li a.active-page {
+        color: #fff;
+        background: #3161da;
+    }
+
+    a[data-toggle="collapse"] {
+        position: relative;
+    }
+
+    .dropdown-toggle::after {
+        display: block;
+        position: absolute;
+        top: 50%;
+        right: 20px;
+        transform: translateY(-50%);
+    }
+
+    ul ul a {
+        font-size: 1.1em !important;
+        padding-left: 25px !important;
+        background: #2a2a2a;
+    }
+
+    ul ul ul a {
+        font-size: 1em !important;
+        padding-left: 50px !important;
+        background: #2a2a2a;
+    }
+
+    ul ul ul ul a {
+        font-size: 0.9em !important;
+        padding-left: 70px !important;
+        background: #2a2a2a;
+    }
+
+    ul ul ul ul ul a {
+        font-size: 0.9em !important;
+        padding-left: 85px !important;
+        background: #2a2a2a;
+    }
+
+    #sidebarCollapse {
+        background-color: transparent;
+        color: #2a2a2a;
+        border: none;
+    }
+
+    #sidebarCollapse:hover {
+        background-color: #2a2a2a;
+        color: #fff;
+    }
+
+/*    #content ul li a {
+        color: #3161da;
+    }
+
+    #content ul li a:hover {
+        color: tomato;
+    }
+
+    #content ul li a h5 {
+        display: none;
+    }
+
+    #content ul li a:hover h5{
+        display: inline;
+        margin-right: 5px;
+        }*/
+        #navbar_content .edit_profile:hover {
+            color: #3161da;
+        }
+
+        #navbar_content .logout:hover {
+            color: tomato;
+        }
+
+        #navbar_content ul li a {
+            color: #3161da;
+        }
+
+        #navbar_content ul li a:hover {
+            color: tomato;
+        }
+
+        #navbar_content ul li a h5 {
+            display: none;
+        }
+
+        #navbar_content ul li a:hover h5{
+            display: inline;
+            margin-right: 5px;
+        }
+
+
+        .card-panel-custom{
+            background-color:#2a2a2a;
+            /*color: #fff;*/
+            /*text-decoration: underline;*/
+        }
+
+        .card-body{
+            padding: 1.25rem 0;
+        }
+
+        .card-header{
+            text-decoration: underline;
+            background-color:#191919;
+        }
+
+        .card-header:hover{
+            background-color:#163993;
+            cursor: pointer;
+        }
+
+    /*.title_content
+    {
+        color: white;
+        }*/
+
+        .username
+        {
+            color: #3161da;
+        }
+
+        .welcome
+        {
+            color: #000000;
+        }
+
+/* ---------------------------------------------------
+    CONTENT STYLE
+    ----------------------------------------------------- */
+
+    #content-records {
+        /*padding: 20px;*/
+        
+        /*temp*/
+        /*color: #FF1D71; */
+        padding: 0px 60px 0px 60px;
+    }
+
+    #content {
+
+        width: 100%;
+        padding: 20px;
+        /*padding: 20px 260px 20px 260px;*/
+        /*transition: all 0.1s;*/
+        position: absolute;
+        top: 0;
+        right: 0;
+    }
+
+    #content.active {
+        /*left: 250px ;*/
+        /*padding-right: 270px;*/
+        padding: 20px;
+    }
+
+    #content .records_header {
+        margin-top: 100px;
+    }
+
+    #content .records {
+        margin-left: 25px; 
+        margin-right: 25px;
+    }
+
+
+
+/* ---------------------------------------------------
+   Modal
+   ----------------------------------------------------- */
+
+   .modal{
+    color: black;
+}
+
+.custom_modal_large{
+    max-width: 90% !important;
+}
+
+
+.modal-lg {
+    /*max-width: 60% !important;*/
+}
+
+.modal-dialog {
+    /*max-width: 50% !important;*/
+}
+
+.modal-header-danger {
+    color:#fff;
+    padding:9px 15px;
+    border-bottom:1px solid #eee;
+    background-color: #d9534f;
+    -webkit-border-top-left-radius: 5px;
+    -webkit-border-top-right-radius: 5px;
+    -moz-border-radius-topleft: 5px;
+    -moz-border-radius-topright: 5px;
+    border-top-left-radius: 5px;
+    border-top-right-radius: 5px;
+}
+
+
+/* ---------------------------------------------------
+    Loading Animation
+    ----------------------------------------------------- */
+    .loader {
+        display:    none;
+        position:   fixed;
+        z-index:    1000;
+        top:        0;
+        left:       0;
+        height:     100%;
+        width:      100%;
+        /*margin-top: 50px;*/
+        background: rgba( 255, 255, 255, .2 ) 
+        url('../../img/loading/loader.gif') 
+        50% 50% 
+        no-repeat;
+    }
+
+/* When the body has the loading class, we turn
+the scrollbar off with overflow:hidden */
+body.loading .loader {
+    overflow: hidden;   
+}
+
+/* Anytime the body has the loading class, our
+modal element will be visible */
+body.loading .loader {
+    display: block;
+}
+
+
+
+
+/* ---------------------------------------------------
+    MEDIAQUERIES
+    ----------------------------------------------------- */
+
+    @media only screen and (max-width: 1040px) {
+
+        html {
+            font-size: 11px;
+        }
+
+        #content-records { 
+            padding: 0;
+        }
+
+        #content.active {
+            left: 0 ;
+            padding: 20px;
+        }
+    }
+
+    @media only screen and (max-width: 720px) {
+
+        html {
+            font-size: 10px;
+        }
+
+        #content-records { 
+            padding: 0;
+        }
+
+
+
+        .custom_modal_large{
+            max-width: 95% !important;
+        }
+    }
+
+    @media only screen and (max-width: 480px) {
+
+        html {
+            font-size: 8.5px;
+        }
+
+        #content {
+            padding: 3px 5px;
+        }
+
+        #content.active {
+            padding: 3px 5px;
+        }
+
+        #content-records {
+            padding: 0;
+        }
+
+
+
+        .records
+        {
+            padding: 0;
+        }
+
+        .custom_modal_large{
+            max-width: 100% !important;
+        }
+
+
+    }
+
+    img{
+
+        max-height:100%;
+        max-width:100%;
+        padding:0px;
+            /*height:auto;
+            width:auto;*/
+        }
+
+        /*#sidebar {
+            width: 200px;
+            }*/
+
+        /*#content.active {
+        left: 150px ;
+        padding-right: 170px;
+        }*/
+
+        @media only screen and (max-width: 320px) {
+
+            #overlay button .mr-2 {
+                margin-right: 0px !important;
+            }
+
+            #overlay button span {
+                display: none;
+            }
+        }
+
+
+
+/* ---------------------------------------------------
+    Error Validation
+    ----------------------------------------------------- */
+    .errorValidation
+    {
+     outline: none;
+     border-radius: 5px;
+     border:  3px solid red;
+     box-shadow: 0 0 5px red;
+ }
+
+ .errorValidation:focus { 
+    outline: none;
+    border-color: red;
+    box-shadow: 0 0 10px red;
+}
+
+/* The message box is shown when the user clicks on the password field */
+.message {
+    color: #000;
+    position: relative;
+    padding: 20px;
+    margin-top: 5px;
+}
+
+.message label {
+	margin:	5px;
+    padding: 5px 35px;
+    font-size: 1em;
+}
+
+label	
+{
+	display: hide;
+}
+
+/* Add a green text color and a checkmark when the requirements are right */
+.valid {
+    color: green;
+}
+
+.valid:before {
+    position: relative;
+    left: -35px;
+    content: "✔";
+}
+
+/* Add a red text color and an "x" when the requirements are wrong */
+.invalid {
+    color: red;
+}
+
+.invalid:before {
+    position: relative;
+    left: -35px;
+    content: "✖";
+}
+
+.loader
+{
+  /*margin-top: 50px; */
+  margin-left: auto; 
+  margin-right: auto;
+}
+
+.ui-sortable-handle:hover
+{
+    cursor: pointer;
+}
+
+/*table tr:not(:first-child):hover {*/
+    /*table tr:hover {
+        cursor: pointer;
+        }*/
+
+/*---------------------------------------------------
+        CUSTOM DATATABLE
+----------------------------------------------------- */
+
+        table{
+            border-color: black;
+        }
+
+
+        .dataTables_wrapper .row div{
+            margin-right: 1px;
+            text-align: left;
+        }
+
+        div.dataTables_wrapper div.dataTables_length, div.dataTables_wrapper div.dataTables_filter, div.dataTables_wrapper div.dataTables_info, div.dataTables_wrapper div.dataTables_paginate {
+            text-align: left;
+        }
+
+        div.dataTables_wrapper div.dataTables_length select {
+
+            margin-left: 25px;
+        }
+        div.dataTables_wrapper div.dataTables_filter input {
+
+            margin-left: 15px;
+        }
+
+        div.dataTables_wrapper div.dataTables_paginate ul.pagination{
+            justify-content: flex-start;
+        }
+
+        .dataTables_wrapper .row .col-md-6, .dataTables_wrapper .row .col-sm-12 {
+            padding-left: 0;
+        }
+

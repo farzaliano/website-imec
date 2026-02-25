@@ -1,0 +1,14 @@
+[27-Jun-2019 21:12:48 Asia/Jakarta] PHP Notice:  Undefined variable: SELECT COUNT(*) FROM cart_detail in /home/u5699648/public_html/function/admin/cart/deleteCart.php on line 24
+[27-Jun-2019 21:12:48 Asia/Jakarta] PHP Warning:  mysqli_query(): Empty query in /home/u5699648/public_html/function/query.php on line 129
+[27-Jun-2019 21:12:51 Asia/Jakarta] PHP Notice:  Undefined variable: SELECT COUNT(*) FROM cart_detail in /home/u5699648/public_html/function/admin/cart/deleteCart.php on line 24
+[27-Jun-2019 21:12:51 Asia/Jakarta] PHP Warning:  mysqli_query(): Empty query in /home/u5699648/public_html/function/query.php on line 129
+[27-Jun-2019 21:12:53 Asia/Jakarta] PHP Notice:  Undefined variable: SELECT COUNT(*) FROM cart_detail in /home/u5699648/public_html/function/admin/cart/deleteCart.php on line 24
+[27-Jun-2019 21:12:53 Asia/Jakarta] PHP Warning:  mysqli_query(): Empty query in /home/u5699648/public_html/function/query.php on line 129
+[27-Jun-2019 21:17:00 Asia/Jakarta] PHP Notice:  Undefined variable: SELECT COUNT(*) FROM cart_detail in /home/u5699648/public_html/function/admin/cart/deleteCart.php on line 24
+[27-Jun-2019 21:17:00 Asia/Jakarta] PHP Warning:  mysqli_query(): Empty query in /home/u5699648/public_html/function/query.php on line 129
+[27-Jun-2019 21:17:02 Asia/Jakarta] PHP Notice:  Undefined variable: SELECT COUNT(*) FROM cart_detail in /home/u5699648/public_html/function/admin/cart/deleteCart.php on line 24
+[27-Jun-2019 21:17:02 Asia/Jakarta] PHP Warning:  mysqli_query(): Empty query in /home/u5699648/public_html/function/query.php on line 129
+[27-Jun-2019 21:37:18 Asia/Jakarta] PHP Notice:  Undefined variable: SELECT COUNT(*) FROM cart_detail in /home/u5699648/public_html/function/admin/cart/deleteCart.php on line 24
+[27-Jun-2019 21:37:18 Asia/Jakarta] PHP Warning:  mysqli_query(): Empty query in /home/u5699648/public_html/function/query.php on line 129
+[27-Jun-2019 21:37:19 Asia/Jakarta] PHP Notice:  Undefined variable: SELECT COUNT(*) FROM cart_detail in /home/u5699648/public_html/function/admin/cart/deleteCart.php on line 24
+[27-Jun-2019 21:37:19 Asia/Jakarta] PHP Warning:  mysqli_query(): Empty query in /home/u5699648/public_html/function/query.php on line 129

@@ -1,0 +1,10 @@
+[03-Jul-2019 00:01:26 Asia/Jakarta] PHP Warning:  mysqli_stmt_bind_param(): Number of variables doesn't match number of parameters in prepared statement in /home/u5699648/public_html/function/query.php on line 104
+[03-Jul-2019 00:01:53 Asia/Jakarta] PHP Warning:  mysqli_stmt_bind_param(): Number of variables doesn't match number of parameters in prepared statement in /home/u5699648/public_html/function/query.php on line 104
+[03-Jul-2019 00:14:13 Asia/Jakarta] PHP Warning:  mysqli_stmt_bind_param(): Number of variables doesn't match number of parameters in prepared statement in /home/u5699648/public_html/function/query.php on line 104
+[04-Jul-2019 12:46:59 Asia/Jakarta] PHP Warning:  mysqli_stmt_bind_param(): Number of variables doesn't match number of parameters in prepared statement in /home/u5699648/public_html/function/query.php on line 104
+[04-Jul-2019 12:47:59 Asia/Jakarta] PHP Warning:  mysqli_stmt_bind_param(): Number of variables doesn't match number of parameters in prepared statement in /home/u5699648/public_html/function/query.php on line 104
+[04-Jul-2019 12:48:02 Asia/Jakarta] PHP Warning:  mysqli_stmt_bind_param(): Number of variables doesn't match number of parameters in prepared statement in /home/u5699648/public_html/function/query.php on line 104
+[12-Jul-2019 18:35:51 Asia/Jakarta] PHP Warning:  mysqli_stmt_bind_param(): Number of variables doesn't match number of parameters in prepared statement in /home/u5699648/public_html/function/query.php on line 104
+[12-Jul-2019 18:37:21 Asia/Jakarta] PHP Warning:  mysqli_stmt_bind_param(): Number of variables doesn't match number of parameters in prepared statement in /home/u5699648/public_html/function/query.php on line 104
+[12-Jul-2019 18:37:25 Asia/Jakarta] PHP Warning:  mysqli_stmt_bind_param(): Number of variables doesn't match number of parameters in prepared statement in /home/u5699648/public_html/function/query.php on line 104
+[12-Jul-2019 18:37:54 Asia/Jakarta] PHP Warning:  mysqli_stmt_bind_param(): Number of variables doesn't match number of parameters in prepared statement in /home/u5699648/public_html/function/query.php on line 104

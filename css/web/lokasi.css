@@ -1,0 +1,162 @@
+#indonesia-map path {
+  fill: #FFF;
+  fill-opacity: 1;
+  stroke:white;
+  stroke-opacity: 1;
+  stroke-width:0.5;
+}
+
+#info-box {
+  display: none;
+  position: absolute;
+  top: 0px;
+  left: 0px;
+  z-index: 1;
+  background-color: #fefefe;
+}
+
+
+.info-lokasi {
+  width: 100%;
+  margin: 10px auto;
+}
+
+.image-box {
+  cursor: pointer;
+  width: 65%;
+  height: auto;
+  margin: 25px auto 10px auto;
+  position: relative;
+  overflow: hidden;
+  box-sizing: border-box;
+  border: 5px solid #dddddd;
+}
+
+.image-box img {
+  width: 100%;
+  height: auto;
+  transition: all 2s;
+  -webkit-transition: all 2s;
+  -moz-transition: all 2s;
+  -o-transition: all 2s;
+}
+
+.image-box:hover img {
+  -webkit-transform: scale(1.2);
+  -moz-transform: scale(1.2);
+  -o-transform: scale(1.2);
+  -ms-transform: scale(1.2);
+  transform: scale(1.2);
+}
+
+#display-lokasi-phone {
+  display: none;
+}
+
+svg {
+  display: block;
+}
+
+#note-map {
+  display: block;
+}
+
+/*--------------------------------- Media Queries --------------------------------------*/
+@media (max-width: 1024px) {
+
+  #note-map {
+    display: none;
+  }
+ 
+  #display-lokasi-phone {
+    display: block;
+  }
+
+  svg {
+    display: none;
+  }
+
+  .image-box {
+    width: 70%;
+  }
+}
+
+@media (max-width: 768px) {
+
+  #note-map {
+    display: none;
+  }
+
+  #display-lokasi-phone {
+    display: block;
+  }
+
+  svg {
+    display: none;
+  }
+  
+  .image-box {
+    width: 100%;
+  }
+}
+
+@media (max-width: 725px) {
+
+  #note-map {
+    display: none;
+  }
+
+  #display-lokasi-phone {
+    display: block;
+  }
+
+  svg {
+    display: none;
+  }
+  
+  .image-box {
+    border: 2px solid #dddddd;
+    width: 100%;
+  }
+}
+
+@media (max-width: 400px) {
+
+  #note-map {
+    display: none;
+  }
+
+  #display-lokasi-phone {
+    display: block;
+  }
+
+  svg {
+    display: none;
+  }
+
+  .image-box {
+    border: 2px solid #dddddd;
+    width: 100%;
+  }
+}
+
+
+@media (max-width: 350px) {
+
+  #note-map {
+    display: none;
+  }
+
+  #display-lokasi-phone {
+    display: block;
+  }
+
+  svg {
+    display: none;
+  }
+
+  .image-box {
+    border: 2px solid #dddddd;
+    width: 100%;
+  }
+}

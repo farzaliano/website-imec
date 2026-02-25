@@ -1,0 +1,7 @@
+[04-Jul-2019 23:37:13 Asia/Jakarta] PHP Notice:  Undefined variable: font_color in /home/u5699648/public_html/function/membership/appointment_details.php on line 146
+[04-Jul-2019 23:37:50 Asia/Jakarta] PHP Notice:  Undefined variable: font_color in /home/u5699648/public_html/function/membership/readRecordKandidatApplicant.php on line 109
+[04-Jul-2019 23:37:51 Asia/Jakarta] PHP Notice:  Undefined variable: font_color in /home/u5699648/public_html/function/membership/appointment_details.php on line 146
+[15-Jul-2019 12:55:18 Asia/Jakarta] PHP Notice:  Undefined variable: id in /home/u5699648/public_html/function/membership/readRecordKandidatApplicant.php on line 32
+[15-Jul-2019 12:55:31 Asia/Jakarta] PHP Notice:  Undefined variable: font_color in /home/u5699648/public_html/function/membership/exam_schedule_member.php on line 106
+[15-Jul-2019 12:55:33 Asia/Jakarta] PHP Notice:  Undefined variable: kode in /home/u5699648/public_html/function/membership/appointment_details.php on line 76
+[15-Jul-2019 12:55:34 Asia/Jakarta] PHP Notice:  Undefined variable: count_voucher in /home/u5699648/public_html/function/membership/voucher_member.php on line 131
